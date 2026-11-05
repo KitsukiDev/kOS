@@ -28,7 +28,8 @@ SECTIONS
 
     . = ALIGN(CONSTANT(MAXPAGESIZE));
     .data : { *(.data .data.*) } :data
-    .dynamic : { *(.dynamic .dynamic.*) } :data :dynamic
+    .got : { *(.got .got.*) } :data
+    .dynamic : { *(.dynamic) } :data :dynamic
     .bss : { *(.bss .bss.*) *(COMMON) } :data
 
     /DISCARD/ : { *(.eh_frame*) *(.note .note.*) *(.interp) }
