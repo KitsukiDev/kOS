@@ -7,3 +7,4 @@ rustflags = ["-C", "link-arg=-Tkernel/linker/x86_64.ld"]
 
 [alias]
 kbuild = "build -p kernel --target x86_64-unknown-none"
+xtask = "run --package xtask --"
